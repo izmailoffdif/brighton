@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="silver">
+      <stop stop-color="#aebfce" stop-opacity="0"/>
+      <stop offset=".27" stop-color="#aebfce" stop-opacity=".1"/>
+      <stop offset=".56" stop-color="#c6d2df" stop-opacity=".28"/>
+      <stop offset=".65" stop-color="#e3ecf4" stop-opacity=".53"/>
+      <stop offset=".8" stop-color="#aebfce" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#aebfce" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx=".62" cy=".99" r=".48" gradientTransform="translate(0 -1.98) scale(1 3)">
+      <stop stop-color="#8194ac" stop-opacity=".17"/>
+      <stop offset=".45" stop-color="#55677c" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#55677c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M80 79C560 79 749 7 1360 42Q845 -28 80 79" fill="url(#sheen)"/>
+  <path d="M80 79C560 79 749 7 1360 42" stroke="url(#silver)" stroke-width="1" vector-effect="non-scaling-stroke" fill="none"/>
+</svg>

@@ -114,3 +114,13 @@
  .visit-actions .primary{min-height:46px}
  .visit-actions .phone{font-size:.94rem}
 }
+.studio::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #090b0d;
+  pointer-events: none;
+}

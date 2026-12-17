@@ -98,7 +98,7 @@ html{scrollbar-gutter:stable}
  .explore{display:none}
 }
 @media (max-width:760px),(max-aspect-ratio:1/1){
- .services{display:flex;align-items:stretch;flex-direction:column;min-height:100dvh;
+ .services{display:flex;align-items:stretch;flex-direction:column;min-height:100svh;
   background:linear-gradient(180deg,#090b0d 28%,#111418 66%,#090b0d)}
  .reel{position:relative;inset:auto;flex:1 0 clamp(230px,39svh,540px)}
  .reel-layers{mask-image:none}
